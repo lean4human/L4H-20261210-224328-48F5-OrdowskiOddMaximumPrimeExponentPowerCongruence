@@ -24,6 +24,30 @@
           "value": "这个问题询问，含有重复素因子的奇数能否与其最大素因子指数在以二的乘法阶为模时同余。"
         }
       },
+      "review": {
+        "boundary_cases": "Oddness excludes zero. At one the maximum is zero, and at a squarefree integer above one it is one, so both fail the strict threshold.",
+        "correspondence": {
+          "conclusion": "The two powers of two, using the witness and its largest prime exponent as exponents, agree modulo the witness.",
+          "correspondence": "A natural number satisfying Odd is positive. Its oddness ensures invertibility of two, so agreement of those powers is equivalent to congruence of the exponents modulo the order.",
+          "definitions": "The largest exponent comes from the distinct prime factors, with value zero at one. The order is taken in the unit group modulo the proposed witness.",
+          "hypotheses": "The witness is a natural number, is odd, and has at least one prime factor of exponent greater than one.",
+          "reviewer": "site-review-30GKZ5fg-t8l7YqD2TSDagKm55UbFaPKH3-_bqkxuwc",
+          "scope": "The existential target covers the third question in Ordowski's 2019 OEIS comment in full. The neighboring questions use Euler's totient and the Carmichael function, respectively.",
+          "source_statement": "Ordowski's third question asks for an odd positive integer whose largest prime exponent exceeds one and is congruent to the integer modulo the order of two."
+        },
+        "dependencies": "The target uses Mathlib for natural prime factorization, the finite supremum, oddness, powers and natural modular equivalence.",
+        "domains": "The source takes positive integer inputs and prime divisors. Lean uses a natural witness with Odd and computes the maximum over its distinct prime divisors.",
+        "evidence": {
+          "audit_sha256": "c5f7cdddea66228b7ba6a6fbbda78b2695a46cc9d5baf1e3402ebbbc3c185515",
+          "owner_pull_request": 1,
+          "proposal_sha256": "f6bb98496f5c82134a478b41efa7274e268b11b132c39ed5f92d6f2b18c6bcd4"
+        },
+        "nonvacuity": "Odd integers with a repeated prime factor satisfy the guards. The target still asks for one satisfying the additional base-two congruence.",
+        "preparer": "site-publication-04a6bf7698f4364a517c76db52ef07a895eac277",
+        "reviewer": "site-review-30GKZ5fg-t8l7YqD2TSDagKm55UbFaPKH3-_bqkxuwc",
+        "source_sha256": "dc5588394aee2cbfad8faab88fc4c77baf9e3eecf41bbaee8295972554357582",
+        "target_digest": "635402799919c0dbbc8661fc080949ecb3035500486257173f4315491c346d49"
+      },
       "source": {
         "authors": [
           "Thomas Ordowski"
@@ -34,7 +58,7 @@
         "revision": "04a6bf7698f4364a517c76db52ef07a895eac277",
         "sha256": "dc5588394aee2cbfad8faab88fc4c77baf9e3eecf41bbaee8295972554357582"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "635402799919c0dbbc8661fc080949ecb3035500486257173f4315491c346d49"
     }
   }
