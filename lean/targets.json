@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-224328-48F5-OrdowskiOddMaximumPrimeExponentPowerCongruence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Does there exist an odd positive integer $n$ such that $a(n)>1$ and\n$$\nn\\equiv a(n)\\pmod{\\operatorname{ord}_{n}(2)}?\n$$\nFor such an $n$, the latter congruence is equivalent to\n$$\n2^n\\equiv 2^{a(n)}\\pmod n.\n$$",
+          "title": "Ordowski’s question on odd integers and powers of two",
+          "value": "The question asks whether the largest exponent in the prime factorization of an odd integer can agree with that integer modulo the multiplicative order of two, with at least one repeated prime factor."
+        },
+        "zh": {
+          "statement": "是否存在奇正整数 $n$，使得 $a(n)>1$ 且满足下列同余？\n$$\nn\\equiv a(n)\\pmod{\\operatorname{ord}_{n}(2)}.\n$$\n对这样的 $n$，上述同余等价于\n$$\n2^n\\equiv 2^{a(n)}\\pmod n.\n$$",
+          "title": "Ordowski 关于奇数与以二为底的幂同余的问题",
+          "value": "这个问题询问，含有重复素因子的奇数能否与其最大素因子指数在以二的乘法阶为模时同余。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Thomas Ordowski"
+        ],
+        "locator": "OEIS A051903, COMMENTS, December 2, 2019, third question under Problems, including the equivalent congruence using powers of two.",
+        "path": "README.md",
+        "prior_credit": "Labos Elemer authored the OEIS sequence entry. Thomas Ordowski posed the third question in 2019. Ansh Mishra reported an affirmative answer in 2026 and attributed it to his joint work with Aryan Senthilkumar.",
+        "revision": "04a6bf7698f4364a517c76db52ef07a895eac277",
+        "sha256": "dc5588394aee2cbfad8faab88fc4c77baf9e3eecf41bbaee8295972554357582"
+      },
+      "state": "preparing",
+      "target_digest": "635402799919c0dbbc8661fc080949ecb3035500486257173f4315491c346d49"
+    }
+  }
 }
